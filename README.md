@@ -60,9 +60,7 @@ Aplikasi manajemen katalog buku berbasis **Flutter** dengan integrasi **REST API
 
 | ☀️ Light Mode | 🌙 Dark Mode |
 | :---: | :---: |
-|<img width="636" height="911" alt="WhatsApp Image 2026-12-09 at 09 59 20" src="https://github.com/user-attachments/assets/d8768522-2cdf-440c-828a-e895f7de8c60" />
- |<img width="638" height="935" alt="WhatsApp Image 2026-12-09 at 10 10 11 (1)" src="https://github.com/user-attachments/assets/cd180b52-f02b-4e8b-bad3-b7fb580daf52" />
- |
+|<img width="636" height="911" alt="WhatsApp Image 2026-12-09 at 09 59 20" src="https://github.com/user-attachments/assets/d8768522-2cdf-440c-828a-e895f7de8c60" /> |<img width="638" height="935" alt="WhatsApp Image 2026-12-09 at 10 10 11 (1)" src="https://github.com/user-attachments/assets/cd180b52-f02b-4e8b-bad3-b7fb580daf52" />|
 
 ---
 
@@ -83,11 +81,10 @@ Aplikasi manajemen katalog buku berbasis **Flutter** dengan integrasi **REST API
 ---
 
 ### 5. Halaman Ringkasan & Pengaturan Bahasa (EN & ID)
-> **[POSISI SCREENSHOT 5A (BAHASA INGGRIS) & 5B (BAHASA INDONESIA)]**
 
 | 🇬🇧 Bahasa Inggris (`EN`) | 🇮🇩 Bahasa Indonesia (`ID`) |
 | :---: | :---: |
-| <img src="screenshots/5_summary_en.png" alt="Summary English" width="320"/> | <img src="screenshots/5_summary_id.png" alt="Summary Indonesia" width="320"/> |
+|<img width="645" height="927" alt="WhatsApp Image 2026-12-09 at 10 09 59" src="https://github.com/user-attachments/assets/b2f71955-cf4d-411f-84ad-d41a01d5daa0" />|<img width="666" height="932" alt="WhatsApp Image 2026-12-09 at 10 09 59 (1)" src="https://github.com/user-attachments/assets/fcde7812-b71b-48c0-b677-0e6dca389c22" />|
 
 ---
 
