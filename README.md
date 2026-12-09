@@ -36,7 +36,7 @@ Aplikasi manajemen katalog buku berbasis **Flutter** dengan integrasi **REST API
 
 ## 🧪 Bukti Pengujian (`flutter test`)
 
-> **[POSISI SCREENSHOT 0 - BUKTI FLUTTER TEST]**
+
 
 <img width="818" height="100" alt="WhatsApp Image 2026-12-09 at 10 12 49" src="https://github.com/user-attachments/assets/154458cb-ef0e-4530-b371-20c1ad1646e7" />
 
@@ -60,7 +60,9 @@ Aplikasi manajemen katalog buku berbasis **Flutter** dengan integrasi **REST API
 
 | ☀️ Light Mode | 🌙 Dark Mode |
 | :---: | :---: |
-| <img src="screenshots/2_catalog_light.png" alt="Catalog Light Mode" width="320"/> | <img src="screenshots/2_catalog_dark.png" alt="Catalog Dark Mode" width="320"/> |
+|<img width="636" height="911" alt="WhatsApp Image 2026-12-09 at 09 59 20" src="https://github.com/user-attachments/assets/d8768522-2cdf-440c-828a-e895f7de8c60" />
+ |<img width="638" height="935" alt="WhatsApp Image 2026-12-09 at 10 10 11 (1)" src="https://github.com/user-attachments/assets/cd180b52-f02b-4e8b-bad3-b7fb580daf52" />
+ |
 
 ---
 
