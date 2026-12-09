@@ -38,7 +38,8 @@ Aplikasi manajemen katalog buku berbasis **Flutter** dengan integrasi **REST API
 
 > **[POSISI SCREENSHOT 0 - BUKTI FLUTTER TEST]**
 
-![Hasil Flutter Test](screenshots/flutter_test.png)
+<img width="818" height="100" alt="WhatsApp Image 2026-12-09 at 10 12 49" src="https://github.com/user-attachments/assets/154458cb-ef0e-4530-b371-20c1ad1646e7" />
+
 
 ---
 
