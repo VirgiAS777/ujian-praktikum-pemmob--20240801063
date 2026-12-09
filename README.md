@@ -48,7 +48,7 @@ Aplikasi manajemen katalog buku berbasis **Flutter** dengan integrasi **REST API
 > **Panduan Edit:** Simpan semua file gambar Anda ke dalam folder `screenshots/`, lalu sesuaikan nama file di dalam `src="..."` di bawah ini jika berbeda.
 
 ### 1. Halaman Splash / Onboarding
-> **[POSISI SCREENSHOT 1 - HALAMAN SPLASH]**
+
 
 <p align="center"><<img width="630" height="907" alt="WhatsApp Image 2026-12-09 at 09 40 51" src="https://github.com/user-attachments/assets/1fd393e1-97b8-40ec-9957-8ebed050b9df" />
 ></p>
@@ -56,7 +56,7 @@ Aplikasi manajemen katalog buku berbasis **Flutter** dengan integrasi **REST API
 ---
 
 ### 2. Halaman Utama Katalog Buku (Light Mode & Dark Mode)
-> **[POSISI SCREENSHOT 2A (LIGHT MODE) & 2B (DARK MODE)]**
+
 
 | ☀️ Light Mode | 🌙 Dark Mode |
 | :---: | :---: |
@@ -65,16 +65,18 @@ Aplikasi manajemen katalog buku berbasis **Flutter** dengan integrasi **REST API
 ---
 
 ### 3. Halaman Tambah Buku (Form + Koordinat Lokasi LBS)
-> **[POSISI SCREENSHOT 3 - HALAMAN ADD BOOK + GPS]**
 
-<p align="center"><img src="screenshots/3_add_book.png" alt="Add Book Screen" width="320"/></p>
+
+<p align="center"><<img width="630" height="913" alt="WhatsApp Image 2026-12-09 at 10 00 09" src="https://github.com/user-attachments/assets/eceeb7d7-fac1-4da9-89ef-75b67b66ebfb" />
+></p>
 
 ---
 
 ### 4. Halaman Detail Buku & Perubahan Status Baca
-> **[POSISI SCREENSHOT 4 - HALAMAN DETAIL BUKU]**
 
-<p align="center"><img src="screenshots/4_detail.png" alt="Detail Book Screen" width="320"/></p>
+
+<p align="center"><<img width="625" height="917" alt="WhatsApp Image 2026-12-09 at 10 01 53" src="https://github.com/user-attachments/assets/e62b11ac-d103-42e0-ba2f-a6a7f1a1f308" />
+></p>
 
 ---
 
