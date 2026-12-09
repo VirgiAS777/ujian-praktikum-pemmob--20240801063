@@ -50,7 +50,8 @@ Aplikasi manajemen katalog buku berbasis **Flutter** dengan integrasi **REST API
 ### 1. Halaman Splash / Onboarding
 > **[POSISI SCREENSHOT 1 - HALAMAN SPLASH]**
 
-<p align="center"><img src="screenshots/1_splash.png" alt="Splash Screen" width="320"/></p>
+<p align="center"><<img width="630" height="907" alt="WhatsApp Image 2026-12-09 at 09 40 51" src="https://github.com/user-attachments/assets/1fd393e1-97b8-40ec-9957-8ebed050b9df" />
+></p>
 
 ---
 
